@@ -1,0 +1,29 @@
+{
+  "name": "compra-venda-casa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon api/index.js",
+    "start": "node api/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edgarmacalane/mern-casasvenda.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/edgarmacalane/mern-casasvenda/issues"
+  },
+  "homepage": "https://github.com/edgarmacalane/mern-casasvenda#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
